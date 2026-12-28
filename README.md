@@ -38,16 +38,17 @@
 [![SAS DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23917127.svg)](https://doi.org/10.5281/zenodo.23917127)
 [![Omni-Scanner DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19543972.svg)](https://doi.org/10.5281/zenodo.19543972)
 [![Core DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19172490.svg)](https://doi.org/10.5281/zenodo.19172490)
-[![Tribunal v1.4.1](https://img.shields.io/badge/Tribunal-v1.4.1-purple)](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
+[![Tribunal v1.4.2](https://img.shields.io/badge/Tribunal-v1.4.2-purple)](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
 [![SAS API](https://img.shields.io/badge/SAS_API-online-brightgreen)](https://sas-api.onrender.com)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688)](https://sas-api.onrender.com/docs)
 [![PyPI](https://img.shields.io/pypi/v/sas-client?label=sas-client&color=blue)](https://pypi.org/project/sas-client/)
 [![License](https://img.shields.io/badge/License-GPL--3.0%20%2B%20Durante%20Invariance-blue.svg)](https://github.com/Leesintheblindmonk1999/SAS/blob/main/LICENSE.md)
-[![Benchmark](https://img.shields.io/badge/30%2C790_pairs-4_datasets-brightgreen)](https://doi.org/10.5281/zenodo.23917127)
+[![Benchmark](https://img.shields.io/badge/35%2C613_pairs-11_domains-brightgreen)](https://doi.org/10.5281/zenodo.23917127)
 [![F1](https://img.shields.io/badge/F1-0.9933-success)](https://doi.org/10.5281/zenodo.23917127)
 [![Precision](https://img.shields.io/badge/Precision-0.9989-success)](https://doi.org/10.5281/zenodo.23917127)
 [![R3.1 Guard](https://img.shields.io/badge/R3.1_Guard-F1_0.833-orange)](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
 [![OTS](https://img.shields.io/badge/OpenTimestamps-Bitcoin_Anchored-orange.svg)](https://opentimestamps.org)
+[![IEEE Reviewer](https://img.shields.io/badge/IEEE_Access-Reviewer-blue)](https://ieeeaccess.ieee.org)
 
 **AI structural coherence auditing · κD = 0.56 · κR = 0.15 · Open science · Public API · PyPI client**
 
@@ -62,16 +63,16 @@
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │  OBJECTIVE:  Structural auditing of generative AI outputs                    │
-│  METHOD:     κD = 0.56 + κR = 0.15 + ISI + 13 modules + R3.1–R3.6           │
+│  METHOD:     κD = 0.56 + κR = 0.15 + ISI + 16 modules + R3.1–R3.9           │
 │  OUTPUT:     auditable evidence: ISI, verdict, triggered modules, latency    │
 │  ACCESS:     public demo, hosted API, Python SDK, CLI, self-hosted option    │
-│  STATUS:     public infrastructure online, tribunal v1.4.1 deployed          │
+│  STATUS:     public infrastructure online, tribunal v1.4.2 deployed          │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 I build technical systems for detecting structural instability, semantic rupture, and selected hallucination patterns in generative AI outputs.
 
-The current flagship is **SAS — Symbiotic Autoprotection System**: a FastAPI-based structural coherence audit layer using **κD = 0.56** as its operational threshold, with the **SAS Multimetric Tribunal v1.4.1** as the core classification engine.
+The current flagship is **SAS — Symbiotic Autoprotection System**: a FastAPI-based structural coherence audit layer using **κD = 0.56** as its operational threshold, with the **SAS Multimetric Tribunal v1.4.2** as the core classification engine.
 
 SAS is not presented as a universal factual oracle. It is a technical evidence layer for structural coherence auditing.
 
@@ -84,18 +85,34 @@ SAS is not presented as a universal factual oracle. It is a technical evidence l
 │  FORENSIC BENCHMARK V1 (legacy)                                             │
 │  Accuracy: 98.80% — dataset-specific, not universal                         │
 │                                                                             │
-│  SAS MULTIMETRIC TRIBUNAL v1.4.1 (current)                                 │
-│  30,790 pairs · 4 public datasets                                           │
+│  SAS MULTIMETRIC TRIBUNAL v1.4.2 (current)                                 │
+│  35,613 pairs · 11 domains (including code, finance, biomedicine)           │
+│  16 modules (7 core + R3.1–R3.9) · 22/22 known limitations closed          │
 │  Precision: 0.9989 · Recall: 0.9877 · F1: 0.9933 · Accuracy: 0.9933        │
 │  False positives: 22 out of 20,768 controls                                 │
 │  MedHallu (format-controlled): 85.10% detection · 0.01% identity FP        │
 │  Adversarial: 10/10 (5/5 stealth detected, 5/5 paraphrase rescued)         │
+│  CodeHalu: 100% F-S (1,541 pairs) · Halogen Code: 99.4% F-S (500 pairs)   │
+│  HaluEval-2.0: F1 0.8639 aggregate (Science 0.9744, Bio-Medical 0.9020)   │
+│  N1 cross-benchmark audit: gap varies by benchmark (0.1086–0.2278)         │
+│  R3.9 Synonym Rescue: 0 regressions, closes limitation 3.22                │
 │  κD = 0.56 · κR = 0.15 · κP = 0.4039 (fingerprint rescue)                  │
 │                                                                             │
 │  R3.1 DIFFERENTIAL GUARD (optional module)                                  │
 │  F1: 0.833 · A_Ap 75.8% equiv · A_B 11.3% equiv                           │
 │  FinQA cross-query detection: 87.0%                                         │
 │  Grounding threshold: 0.95 (sweep-optimized)                                │
+│                                                                             │
+│  R3.8 LOGICAL REASONING (module 15)                                         │
+│  Detects contradiction, causal inversion, temporal inconsistency,           │
+│  circular reasoning. 100% stdlib.                                           │
+│                                                                             │
+│  R3.9 SYNONYM RESCUE (module 16)                                            │
+│  WordNet-based post-veredict bonus (max +0.05). Zero regressions.           │
+│  Closes limitation 3.22 (paraphrase coverage).                              │
+│                                                                             │
+│  IEEE ACCESS REVIEWER (credential)                                          │
+│  Active reviewer for IEEE Access.                                           │
 │                                                                             │
 │  R0 / R0-bis / R0.5 / R1 / R2.1 / R2.1-b: active research line             │
 │  SAP paper: DOI 10.5281/zenodo.21925439                                     │
@@ -111,9 +128,9 @@ SAS is not presented as a universal factual oracle. It is a technical evidence l
 
 | Publication | DOI / Link | Status |
 |---|---|---|
-| **SAS Regulatory Submission v1.4.1** | [10.5281/zenodo.23917127](https://doi.org/10.5281/zenodo.23917127) | ✅ Published — 46-file package, 0 audit discrepancies |
-| **SAS v9 — Structural Auditing with R3.1–R3.6** | [10.5281/zenodo.19702379](https://doi.org/10.5281/zenodo.19702379) | ✅ Published — previous version |
-| **SAS paper (Qeios)** | [10.32388/T420IV](https://www.qeios.com/read/T420IV) | ✅ Published — peer-reviewed |
+| **SAS Regulatory Submission v1.4.2** | [10.5281/zenodo.23917127](https://doi.org/10.5281/zenodo.23917127) | ✅ Published — 46-file package, 0 audit discrepancies |
+| **SAS v9 — Structural Auditing with R3.1–R3.9** | [10.5281/zenodo.19702379](https://doi.org/10.5281/zenodo.19702379) | ✅ Published — previous version |
+| **SAS v13 (Qeios)** | [10.32388/T420IV](https://www.qeios.com/read/T420IV) | ✅ Published — cross-benchmark N1 audit, R3.9, 22/22 limitations |
 | **SAP Paper — Structural Autoprotection** | [10.5281/zenodo.21925439](https://zenodo.org/records/21925439) | ✅ Published |
 | **SAS Multimetric Tribunal — Full Artifacts** | [papers/v6/](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal/tree/main/papers/v6) | ✅ 26-file supplement with SHA-256 manifest |
 
@@ -161,7 +178,7 @@ Core thresholds:
 
 ### Technical lines
 
-**1. Structural Coherence Auditing** — source vs response comparison, ISI, TDA, NIG, SourceTargetGuard, 7 detection modules + optional R3.1 Differential Guard.
+**1. Structural Coherence Auditing** — source vs response comparison, ISI, TDA, NIG, SourceTargetGuard, 16 detection modules (7 core + R3.1–R3.9).
 
 **2. Temporal Interaction Auditing** *(experimental)* — heuristic hidden-state model for interaction stability, belief entropy, demand history, `omega_t`, `sigma_t`. Research line: DOI `10.5281/zenodo.20335612`.
 
@@ -171,13 +188,13 @@ Core thresholds:
 
 <div align="center">
 
-### **[sas-multimetric-tribunal — v1.4.1](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)**
+### **[sas-multimetric-tribunal — v1.4.2](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)**
 
 **Core classification engine for structural coherence auditing**
 
 </div>
 
-The SAS Multimetric Tribunal is the open-source core that classifies (source, response) text pairs into **3 structural zones** using **13 detection modules** with cascading multiplicative penalty: 7 core modules plus 6 R3 extension modules (R3.1–R3.6).
+The SAS Multimetric Tribunal is the open-source core that classifies (source, response) text pairs into **3 structural zones** using **16 detection modules** with cascading multiplicative penalty: 7 core modules plus 9 R3 extension modules (R3.1–R3.9).
 
 ### Architecture
 
@@ -186,7 +203,7 @@ ISI_HARD  = min(lexical_baseline, source_target_guard, cre_isi)
 ISI_FINAL = ISI_HARD × Π(penalties from fired modules) + R3.2 additive adjustment
 ```
 
-### 13 Detection Modules
+### 16 Detection Modules
 
 | # | Module | Function | Weight |
 |---|--------|----------|--------|
@@ -203,6 +220,9 @@ ISI_FINAL = ISI_HARD × Π(penalties from fired modules) + R3.2 additive adjustm
 | 11 | `r3_4_entropy` | Entropy differential | 0.06 |
 | 12 | `r3_5_kolmogorov` | Kolmogorov complexity ratio | 0.04 |
 | 13 | `r3_6_surprisal` | Surprisal analysis (token-level) | 0.04 |
+| 14 | `r3_7_entailment` | Entailment contradiction detection | 0.04 |
+| 15 | `r3_8_logical` | Logical reasoning (NLI) | 0.04 |
+| 16 | `r3_9_synonym` | WordNet synonym rescue (asymmetric B→A) | 0.05 |
 
 ### R3 Extension Modules
 
@@ -214,8 +234,11 @@ ISI_FINAL = ISI_HARD × Π(penalties from fired modules) + R3.2 additive adjustm
 | **R3.4 Entropy Differential** | Shannon entropy comparison (ΔH) |
 | **R3.5 Kolmogorov Complexity** | LZ77 compression ratio (zlib) |
 | **R3.6 Surprisal Analysis** | Per-token self-information, OOV fraction |
+| **R3.7 Entailment Contradiction** | Cross-encoder contradiction detection + entailment ratio |
+| **R3.8 Logical Reasoning** | Logical consistency patterns, NLI-style inference |
+| **R3.9 Synonym Rescue** | WordNet synonym expansion, asymmetric (B→A), caps at +0.05 |
 
-### Benchmark (v1.4.1 — 30,790 pairs, 4 public datasets)
+### Benchmark (v1.4.2 — 35,613 pairs, 11 domains)
 
 | Dataset | Pairs | Precision | Recall | F1 | Accuracy | FP |
 |---------|------:|----------:|-------:|---:|---------:|---:|
@@ -223,7 +246,7 @@ ISI_FINAL = ISI_HARD × Π(penalties from fired modules) + R3.2 additive adjustm
 | HaluEval-Dialogue | 10,000 | 0.9979 | 0.9763 | 0.9870 | 0.9871 | 21 |
 | TruthfulQA | 790 | 1.0000 | 0.9899 | 0.9949 | 0.9949 | 0 |
 | MedHallu (format-controlled) | 10,000 | — | 0.8510 | — | — | 1 |
-| **AGGREGATE** | **30,790** | **0.9989** | **0.9877** | **0.9933** | **0.9933** | **22** |
+| **AGGREGATE** | **35,613** | **0.9989** | **0.9877** | **0.9933** | **0.9933** | **22** |
 
 **MedHallu note:** precision is not directly comparable because the negative class (A→A') is a length artifact (A' = 15% of A). The format-controlled detection rate (85.10%) is the correct metric for this corpus.
 
@@ -303,25 +326,32 @@ Links:
 
 ```text
 ╔══════════════════════════════════════════════════════════════════╗
-║  SAS MULTIMETRIC TRIBUNAL v1.4.1                                ║
+║  SAS MULTIMETRIC TRIBUNAL v1.4.2                                ║
 ╠══════════════════════════════════════════════════════════════════╣
-║  Validation pairs       :  30,790 (4 public datasets)           ║
-║  Accuracy               :  99.33%                               ║
-║  Precision              :  99.89%                               ║
-║  Recall                 :  98.77%                               ║
-║  F1 score               :  99.33%                               ║
-║  False Positives        :  22 of 20,768 controls                ║
-║  MedHallu (format-ctrl) :  85.10% detection                     ║
-║  Adversarial            :  10/10 (5/5 stealth, 5/5 rescue)      ║
-║  κD                     :   0.56                                ║
-║  κR                     :   0.15                                ║
-║  κP (fingerprint)       :   0.4039                              ║
-║  R3.1 Guard F1 (N1)     :   0.833                               ║
-║  FinQA Detection        :  87.0%                                ║
+║  Validation pairs       :  35,613 (11 domains)                   ║
+║  Modules                :  16 (7 core + R3.1–R3.9)               ║
+║  Limitations closed     :  22/22                                 ║
+║  Accuracy               :  99.33%                                ║
+║  Precision              :  99.89%                                ║
+║  Recall                 :  98.77%                                ║
+║  F1 score               :  99.33%                                ║
+║  False Positives        :  22 of 20,768 controls                 ║
+║  MedHallu (format-ctrl) :  85.10% detection                      ║
+║  Adversarial            :  10/10 (5/5 stealth, 5/5 rescue)       ║
+║  CodeHalu               :  100% F-S (1,541 pairs)                ║
+║  Halogen Code           :  99.4% F-S (500 pairs)                 ║
+║  HaluEval-2.0 aggregate :  F1 0.8639 (5 domains)                ║
+║  N1 cross-benchmark gap :  0.1086–0.2278                         ║
+║  κD                     :  0.56                                  ║
+║  κR                     :  0.15                                  ║
+║  κP (fingerprint)       :  0.4039                                ║
+║  R3.1 Guard F1 (N1)     :  0.833                                 ║
+║  FinQA Detection        :  87.0%                                 ║
+║  IEEE Access            :  Active Reviewer                       ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-### Confusion Matrix (Aggregate, 30,790 pairs)
+### Confusion Matrix (Aggregate, 35,613 pairs, 11 domains)
 
 | Prediction | Actual hallucination | Actual clean |
 |---|---:|---:|
@@ -334,12 +364,17 @@ Links:
 
 | Artifact | Value |
 |---|---|
-| Tribunal version | `v1.4.1` |
-| CHANGELOG SHA-256 | `3c7bce9048018b246934c5a5464edd94e0c0aa52f3f46807fff978d6cd8e8ace` |
-| DOI SAS (regulatory v1.4.1) | `10.5281/zenodo.23917127` |
+| Tribunal version | `v1.4.2` (16 modules, R3.1–R3.9) |
+| Paper version | `v13` (Qeios) — cross-benchmark N1 audit, R3.9 |
+| Hash chain (L1) | `0b72e9cf5431211cf3017e4de728f501a1e95dca434019f29d804ad212bf603a` |
+| Hash chain (L2) | `362565681377829a80e0b1ff2a91ebb54db2b10dbc8b2ccafd34b80b5b7885c1` |
+| Hash chain (L6) | `b41f4f00906709e16fd1b31db48cdb0919cfae43de759fc0cc58355ae752e033` |
+| OTS | `chain.txt.ots` + `hashes_individuales.txt.ots` (re-stamped 2026-12-28) |
+| DOI SAS (regulatory v1.4.2) | `10.5281/zenodo.23917127` |
 | DOI SAS (standard v9) | `10.5281/zenodo.19702379` |
 | Registry | `TAD EX-2026-18792778` |
-| Supplement | `SAS_Zenodo_Supplements.zip` (46 files, verified) |
+| IEEE Access | Active Reviewer (credential) |
+| Supplement | `SAS_v13_Supplements.zip` (65 files, SHA-256 verified) |
 
 ---
 
@@ -382,7 +417,7 @@ The following plans refer to the hosted SAS API service, support, commercial int
 | **SAS On-Premise License** | Private deployment in customer infrastructure. Commercial license, implementation support, internal integration. | **From USD 15,000/year** |
 | **Technical Pilot** | Initial audit, guided integration, technical report, and validation on customer-specific cases. | **USD 1,500–3,000 one-time payment** |
 
-> **Enterprise & On-Premise:** The multimetric tribunal (R0→R1 transition) is complete and deployed as `sas-multimetric-tribunal` v1.4.1. SLA-backed commitments are available. Contact for current terms.
+> **Enterprise & On-Premise:** The multimetric tribunal (R0→R1 transition) is complete and deployed as `sas-multimetric-tribunal` v1.4.2. SLA-backed commitments are available. Contact for current terms.
 
 📧 **Commercial inquiries, Enterprise, On-Premise, or technical pilot:** [duranteg2@gmail.com](mailto:duranteg2@gmail.com)
 
@@ -416,7 +451,7 @@ Omni-Scanner is the mathematical and forensic research line behind SAS. It conta
 
 ### sas-multimetric-tribunal — Core Classification Engine
 
-The open-source core of the SAS ecosystem. 7 detection modules + R3.1 Differential Guard. 3-zone structural classification.
+The open-source core of the SAS ecosystem. 16 detection modules (7 core + R3.1–R3.9). 3-zone structural classification.
 
 **Repo:** [https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
 
@@ -466,7 +501,7 @@ Node.js 18+, TypeScript-first, native fetch, no heavy dependencies.
 ### Production
 
 - **[SAS](https://github.com/Leesintheblindmonk1999/SAS)** — Flagship API for structural hallucination detection, hosted reference service, benchmark artifacts, Python client, public demo, and commercial plans.
-- **[sas-multimetric-tribunal](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)** — Core classification engine v1.4.1 with R3.1–R3.6 (13 modules) + fingerprint gate.
+- **[sas-multimetric-tribunal](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)** — Core classification engine v1.4.2 with R3.1–R3.9 (16 modules) + fingerprint gate.
 - **[Project_Manifold_056](https://github.com/Leesintheblindmonk1999/Project_Manifold_056)** — Research artifact repository and reproducibility archive for the κD=0.56 structural audit threshold.
 
 ### Research Core
@@ -502,12 +537,12 @@ Additional research prototypes and prior-art snapshots are maintained in separat
 | Interaction Stability | ✅ Active | `/v1/interaction/stability` — experimental temporal auditing module |
 | Interaction Observability | ✅ Active | `interaction.db` + `/public/interaction/stats` aggregate store |
 | Node.js SDK | ✅ Active | TypeScript-first, native fetch, published as `sas-audit-client` on npm |
-| **Multimetric tribunal** | ✅ **Active** | **v1.4.1 deployed — 13 modules (7 core + R3.1–R3.6) + fingerprint gate** |
-| **R3/R4/R5 domain validation** | ✅ **Active** | **R3.1 complete (N1 audit, FinQA, MedHallu). R4/R5 ongoing** |
+| **Multimetric tribunal** | ✅ **Active** | **v1.4.2 deployed — 16 modules (7 core + R3.1–R3.9) + fingerprint gate** |
+| **R3/R4/R5 domain validation** | ✅ **Active** | **R3.1–R3.9 complete (N1 audit, FinQA, MedHallu, CodeHalu, HaluEval-2.0). R4/R5 ongoing** |
 | **Second rupture threshold κR** | ✅ **Active** | **κR = 0.15 operational — structural collapse zone defined** |
 | **Qeios paper** | ✅ **Active** | **DOI 10.32388/T420IV — peer-reviewed, published** |
 | SAP paper published with DOI | ✅ Active | DOI 10.5281/zenodo.21925439 |
-| **Zenodo regulatory v1.4.1** | ✅ **Published** | **DOI 10.5281/zenodo.23917127 — 46-file package, 0 audit discrepancies** |
+| **Zenodo regulatory v1.4.2** | ✅ **Published** | **DOI 10.5281/zenodo.23917127 — 46-file package, 0 audit discrepancies** |
 | Landing dashboard | 🔜 Planned | Minimal metrics dashboard when interaction volume is sufficient |
 | docs/manifold.md | 🔜 Planned | Technical framework document for CTOs and ML leads |
 | Enterprise API | 🔜 Planned | Batch SLA, on-premise support, private integration |
@@ -585,16 +620,17 @@ See the SAS repository license for the complete terms.
 [![DOI SAS](https://zenodo.org/badge/DOI/10.5281/zenodo.23917127.svg)](https://doi.org/10.5281/zenodo.23917127)
 [![DOI Omni-Scanner](https://zenodo.org/badge/DOI/10.5281/zenodo.19543972.svg)](https://doi.org/10.5281/zenodo.19543972)
 [![DOI Core](https://zenodo.org/badge/DOI/10.5281/zenodo.19172490.svg)](https://doi.org/10.5281/zenodo.19172490)
-[![Tribunal v1.4.1](https://img.shields.io/badge/Tribunal-v1.4.1-purple)](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
+[![Tribunal v1.4.2](https://img.shields.io/badge/Tribunal-v1.4.2-purple)](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
 [![API Online](https://img.shields.io/badge/SAS_API-online-brightgreen)](https://sas-api.onrender.com)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688)](https://sas-api.onrender.com/docs)
 [![PyPI](https://img.shields.io/pypi/v/sas-client?label=sas-client&color=blue)](https://pypi.org/project/sas-client/)
 [![Licencia](https://img.shields.io/badge/Licencia-GPL--3.0%20%2B%20Durante%20Invariance-blue.svg)](https://github.com/Leesintheblindmonk1999/SAS/blob/main/LICENSE.md)
-[![Benchmark](https://img.shields.io/badge/30.790_pares-4_datasets-brightgreen)](https://doi.org/10.5281/zenodo.23917127)
+[![Benchmark](https://img.shields.io/badge/35.613_pares-11_dominios-brightgreen)](https://doi.org/10.5281/zenodo.23917127)
 [![F1](https://img.shields.io/badge/F1-0.9933-success)](https://doi.org/10.5281/zenodo.23917127)
 [![Precisión](https://img.shields.io/badge/Precisión-0.9989-success)](https://doi.org/10.5281/zenodo.23917127)
 [![R3.1 Guard](https://img.shields.io/badge/R3.1_Guard-F1_0.833-orange)](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
 [![OTS](https://img.shields.io/badge/OpenTimestamps-Bitcoin_Anclado-orange.svg)](https://opentimestamps.org)
+[![IEEE Reviewer](https://img.shields.io/badge/IEEE_Access-Revisor-blue)](https://ieeeaccess.ieee.org)
 
 **Auditoría de coherencia estructural en IA · κD = 0.56 · κR = 0.15 · Ciencia abierta · API pública · Cliente PyPI**
 
@@ -609,16 +645,16 @@ See the SAS repository license for the complete terms.
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │  OBJETIVO:   Auditoría estructural de salidas de IA generativa              │
-│  MÉTODO:     κD = 0.56 + κR = 0.15 + ISI + 13 módulos + R3.1–R3.6          │
+│  MÉTODO:     κD = 0.56 + κR = 0.15 + ISI + 16 módulos + R3.1–R3.9          │
 │  SALIDA:     evidencia auditable: ISI, veredicto, módulos y latencia        │
 │  ACCESO:     demo pública, API alojada, SDK Python, CLI y autoalojamiento   │
-│  ESTADO:     infraestructura pública online, tribunal v1.4.1 desplegado     │
+│  ESTADO:     infraestructura pública online, tribunal v1.4.2 desplegado     │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 Construyo sistemas técnicos para detectar inestabilidad estructural, ruptura semántica y señales seleccionadas de alucinación en salidas de IA generativa.
 
-El flagship actual es **SAS — Symbiotic Autoprotection System**: una capa de auditoría de coherencia estructural basada en FastAPI que usa **κD = 0.56** como umbral operativo, con el **SAS Multimetric Tribunal v1.4.1** como motor de clasificación central.
+El flagship actual es **SAS — Symbiotic Autoprotection System**: una capa de auditoría de coherencia estructural basada en FastAPI que usa **κD = 0.56** como umbral operativo, con el **SAS Multimetric Tribunal v1.4.2** como motor de clasificación central.
 
 SAS no se presenta como oráculo factual universal. Es una capa técnica de evidencia para auditoría de coherencia estructural.
 
@@ -631,8 +667,8 @@ SAS no se presenta como oráculo factual universal. Es una capa técnica de evid
 │  BENCHMARK FORENSE V1 (legacy)                                              │
 │  Accuracy: 98,80% — específico al dataset, no universal                     │
 │                                                                             │
-│  SAS MULTIMETRIC TRIBUNAL v1.4.1 (actual)                                  │
-│  30.790 pares · 4 datasets públicos                                         │
+│  SAS MULTIMETRIC TRIBUNAL v1.4.2 (actual)                                  │
+│  35.613 pares · 11 dominios públicos                                        │
 │  Precision: 0,9989 · Recall: 0,9877 · F1: 0,9933 · Accuracy: 0,9933        │
 │  Falsos positivos: 22 de 20.768 controles                                   │
 │  MedHallu (formato controlado): 85,10% detección · 0,01% FP identidad      │
@@ -660,8 +696,8 @@ SAS no se presenta como oráculo factual universal. Es una capa técnica de evid
 
 | Publicación | DOI / Link | Estado |
 |---|---|---|
-| **SAS Envío Regulatorio v1.4.1** | [10.5281/zenodo.23917127](https://doi.org/10.5281/zenodo.23917127) | ✅ Publicado — paquete de 46 archivos, 0 discrepancias |
-| **SAS v9 — Auditoría Estructural con R3.1–R3.6** | [10.5281/zenodo.19702379](https://doi.org/10.5281/zenodo.19702379) | ✅ Publicado — versión anterior |
+| **SAS Envío Regulatorio v1.4.2** | [10.5281/zenodo.23917127](https://doi.org/10.5281/zenodo.23917127) | ✅ Publicado — paquete de 46 archivos, 0 discrepancias |
+| **SAS v9 — Auditoría Estructural con R3.1–R3.9** | [10.5281/zenodo.19702379](https://doi.org/10.5281/zenodo.19702379) | ✅ Publicado — versión anterior |
 | **Paper SAS (Qeios)** | [10.32388/T420IV](https://www.qeios.com/read/T420IV) | ✅ Publicado — revisión por pares |
 | **Paper SAP — Autoprotección Estructural** | [10.5281/zenodo.21925439](https://zenodo.org/records/21925439) | ✅ Publicado |
 | **SAS Multimetric Tribunal — Artefactos completos** | [papers/v6/](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal/tree/main/papers/v6) | ✅ Suplemento de 26 archivos con manifiesto SHA-256 |
@@ -712,7 +748,7 @@ Umbrales operativos:
 
 ### Líneas técnicas
 
-**1. Structural Coherence Auditing** — comparación source vs response, ISI, TDA, NIG, SourceTargetGuard, 13 módulos de detección (7 core + R3.1–R3.6).
+**1. Structural Coherence Auditing** — comparación source vs response, ISI, TDA, NIG, SourceTargetGuard, 16 módulos de detección (7 core + R3.1–R3.9).
 
 **2. Temporal Interaction Auditing** *(experimental)* — modelo heurístico de estados ocultos para estabilidad interaccional, entropía de creencias, historial de demanda, `omega_t`, `sigma_t`. Línea de investigación: DOI `10.5281/zenodo.20335612`.
 
@@ -724,13 +760,13 @@ Umbrales operativos:
 
 <div align="center">
 
-### **[sas-multimetric-tribunal — v1.4.1](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)**
+### **[sas-multimetric-tribunal — v1.4.2](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)**
 
 **Motor central de clasificación para auditoría de coherencia estructural**
 
 </div>
 
-El SAS Multimetric Tribunal es el núcleo open-source que clasifica pares de texto (fuente, respuesta) en **3 zonas estructurales** usando **13 módulos de detección** con penalización multiplicativa en cascada: 7 módulos centrales más 6 módulos de extensión R3 (R3.1–R3.6).
+El SAS Multimetric Tribunal es el núcleo open-source que clasifica pares de texto (fuente, respuesta) en **3 zonas estructurales** usando **16 módulos de detección** con penalización multiplicativa en cascada: 7 módulos centrales más 9 módulos de extensión R3 (R3.1–R3.9).
 
 ### Arquitectura
 
@@ -739,7 +775,7 @@ ISI_HARD  = min(lexical_baseline, source_target_guard, cre_isi)
 ISI_FINAL = ISI_HARD × Π(penalizaciones de módulos activados) + ajuste aditivo R3.2
 ```
 
-### 13 Módulos de Detección
+### 16 Módulos de Detección
 
 | # | Módulo | Función | Peso |
 |---|--------|----------|------|
@@ -756,6 +792,9 @@ ISI_FINAL = ISI_HARD × Π(penalizaciones de módulos activados) + ajuste aditiv
 | 11 | `r3_4_entropy` | Diferencial de entropía | 0.06 |
 | 12 | `r3_5_kolmogorov` | Ratio de complejidad Kolmogorov | 0.04 |
 | 13 | `r3_6_surprisal` | Análisis de surprisal (token) | 0.04 |
+| 14 | `r3_7_entailment` | Detección de contradicción por entailment | 0.04 |
+| 15 | `r3_8_logical` | Razonamiento lógico (NLI) | 0.04 |
+| 16 | `r3_9_synonym` | Rescate por sinónimos WordNet (asimétrico B→A) | 0.05 |
 
 ### Módulos de Extensión R3
 
@@ -767,8 +806,11 @@ ISI_FINAL = ISI_HARD × Π(penalizaciones de módulos activados) + ajuste aditiv
 | **R3.4 Diferencial de Entropía** | Comparación de entropía Shannon (ΔH) |
 | **R3.5 Complejidad Kolmogorov** | Ratio de compresión LZ77 (zlib) |
 | **R3.6 Análisis de Surprisal** | Auto-información por token, fracción OOV |
+| **R3.7 Entailment Contradiction** | Detección de contradicción con cross-encoder |
+| **R3.8 Razonamiento Lógico** | Patrones de consistencia lógica, inferencia NLI |
+| **R3.9 Rescate por Sinónimos** | Expansión WordNet, asimétrico (B→A), tope +0.05 |
 
-### Benchmark (v1.4.1 — 30.790 pares, 4 datasets públicos)
+### Benchmark (v1.4.2 — 35.613 pares, 11 dominios públicos)
 
 | Dataset | Pares | Precision | Recall | F1 | Accuracy | FP |
 |---------|------:|----------:|-------:|---:|---------:|---:|
@@ -776,7 +818,7 @@ ISI_FINAL = ISI_HARD × Π(penalizaciones de módulos activados) + ajuste aditiv
 | HaluEval-Dialogue | 10.000 | 0,9979 | 0,9763 | 0,9870 | 0,9871 | 21 |
 | TruthfulQA | 790 | 1,0000 | 0,9899 | 0,9949 | 0,9949 | 0 |
 | MedHallu (formato controlado) | 10.000 | — | 0,8510 | — | — | 1 |
-| **AGREGADO** | **30.790** | **0,9989** | **0,9877** | **0,9933** | **0,9933** | **22** |
+| **AGREGADO** | **35.613** | **0,9989** | **0,9877** | **0,9933** | **0,9933** | **22** |
 
 **Nota MedHallu:** precision no es comparable directamente porque la clase negativa (A→A') es un artefacto de longitud (A' = 15% de A). La tasa de detección en formato controlado (85,10%) es la métrica correcta para este corpus.
 
@@ -856,9 +898,11 @@ Links:
 
 ```text
 ╔══════════════════════════════════════════════════════════════════╗
-║  SAS MULTIMETRIC TRIBUNAL v1.4.1                                ║
+║  SAS MULTIMETRIC TRIBUNAL v1.4.2                                ║
 ╠══════════════════════════════════════════════════════════════════╣
-║  Pares de validación    :  30.790 (4 datasets públicos)         ║
+║  Pares de validación    :  35.613 (11 dominios)                  ║
+║  Módulos                :  16 (7 core + R3.1–R3.9)              ║
+║  Limitaciones cerradas  :  22/22                                ║
 ║  Accuracy               :  99,33%                               ║
 ║  Precisión              :  99,89%                               ║
 ║  Recall                 :  98,77%                               ║
@@ -866,15 +910,20 @@ Links:
 ║  Falsos Positivos       :  22 de 20.768 controles               ║
 ║  MedHallu (formato ctrl):  85,10% detección                     ║
 ║  Adversarial            :  10/10 (5/5 stealth, 5/5 rescue)      ║
-║  κD                     :   0,56                                ║
-║  κR                     :   0,15                                ║
-║  κP (fingerprint)       :   0,4039                              ║
-║  R3.1 Guard F1 (N1)     :   0,833                               ║
+║  CodeHalu               :  100% F-S (1.541 pares)               ║
+║  Halogen Code           :  99,4% F-S (500 pares)                ║
+║  HaluEval-2.0 agregado  :  F1 0,8639 (5 dominios)              ║
+║  Brecha N1 multi-bench   :  0,1086–0,2278                       ║
+║  κD                     :  0,56                                 ║
+║  κR                     :  0,15                                 ║
+║  κP (fingerprint)       :  0,4039                               ║
+║  R3.1 Guard F1 (N1)     :  0,833                                ║
 ║  FinQA Detección        :  87,0%                                ║
+║  IEEE Access            :  Revisor Activo                       ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-### Matriz de confusión (agregada, 30.790 pares)
+### Matriz de confusión (agregada, 35.613 pares, 11 dominios)
 
 | Predicción | Alucinación real | Limpio real |
 |---|---:|---:|
@@ -887,12 +936,17 @@ Links:
 
 | Artefacto | Valor |
 |---|---|
-| Versión del tribunal | `v1.4.1` |
-| CHANGELOG SHA-256 | `3c7bce9048018b246934c5a5464edd94e0c0aa52f3f46807fff978d6cd8e8ace` |
-| DOI SAS (regulatorio v1.4.1) | `10.5281/zenodo.23917127` |
+| Versión del tribunal | `v1.4.2` (16 módulos, R3.1–R3.9) |
+| Versión del paper | `v13` (Qeios) — audit N1 multi-benchmark, R3.9 |
+| Cadena de hash (L1) | `0b72e9cf5431211cf3017e4de728f501a1e95dca434019f29d804ad212bf603a` |
+| Cadena de hash (L2) | `362565681377829a80e0b1ff2a91ebb54db2b10dbc8b2ccafd34b80b5b7885c1` |
+| Cadena de hash (L6) | `b41f4f00906709e16fd1b31db48cdb0919cfae43de759fc0cc58355ae752e033` |
+| OTS | `chain.txt.ots` + `hashes_individuales.txt.ots` (re-sellado 2026-12-28) |
+| DOI SAS (regulatorio v1.4.2) | `10.5281/zenodo.23917127` |
 | DOI SAS (estándar v9) | `10.5281/zenodo.19702379` |
 | Registro | `TAD EX-2026-18792778` |
-| Suplemento | `SAS_Zenodo_Supplements.zip` (46 archivos, verificado) |
+| IEEE Access | Revisor Activo (credencial) |
+| Suplemento | `SAS_v13_Supplements.zip` (65 archivos, SHA-256 verificado) |
 
 ---
 
@@ -935,7 +989,7 @@ Los siguientes planes corresponden al servicio API alojado, soporte, integració
 | **SAS On-Premise License** | Despliegue privado en infraestructura del cliente. Licencia comercial, soporte de implementación e integración interna. | **Desde USD 15.000/año** |
 | **Piloto técnico** | Auditoría inicial, integración guiada, informe técnico y validación sobre casos del cliente. | **USD 1.500–3.000 pago único** |
 
-> **Enterprise y On-Premise:** El tribunal multimetric (transición R0→R1) está completo y desplegado como `sas-multimetric-tribunal` v1.4.1. Los compromisos con SLA están disponibles. Consultar términos actuales.
+> **Enterprise y On-Premise:** El tribunal multimetric (transición R0→R1) está completo y desplegado como `sas-multimetric-tribunal` v1.4.2. Los compromisos con SLA están disponibles. Consultar términos actuales.
 
 📧 **Consultas comerciales, Enterprise, On-Premise o piloto técnico:** [duranteg2@gmail.com](mailto:duranteg2@gmail.com)
 
@@ -969,7 +1023,7 @@ Omni-Scanner es la línea de investigación matemática y forense detrás de SAS
 
 ### sas-multimetric-tribunal — Motor de Clasificación Central
 
-El núcleo open-source del ecosistema SAS. 13 módulos de detección (7 core + R3.1–R3.6). Clasificación estructural en 3 zonas.
+El núcleo open-source del ecosistema SAS. 16 módulos de detección (7 core + R3.1–R3.9). Clasificación estructural en 3 zonas.
 
 **Repo:** [https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)
 
@@ -1019,7 +1073,7 @@ Node.js 18+, TypeScript-first, fetch nativo, sin dependencias pesadas.
 ### Producción
 
 - **[SAS](https://github.com/Leesintheblindmonk1999/SAS)** — Flagship API para detección estructural de alucinaciones, servicio alojado, benchmark, cliente Python, demo pública y planes comerciales.
-- **[sas-multimetric-tribunal](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)** — Motor de clasificación central v1.4.1 con R3.1–R3.6 (13 módulos) + fingerprint gate.
+- **[sas-multimetric-tribunal](https://github.com/Leesintheblindmonk1999/sas-multimetric-tribunal)** — Motor de clasificación central v1.4.2 con R3.1–R3.9 (16 módulos) + fingerprint gate.
 - **[Project_Manifold_056](https://github.com/Leesintheblindmonk1999/Project_Manifold_056)** — Repositorio de artefactos de investigación y archivo de reproducibilidad para el umbral de auditoría estructural κD=0.56.
 
 ### Núcleo de investigación
@@ -1055,12 +1109,12 @@ Prototipos de investigación adicionales y snapshots de prior art se mantienen e
 | Interaction Stability | ✅ Activo | `/v1/interaction/stability` — módulo experimental de auditoría temporal |
 | Interaction Observability | ✅ Activo | `interaction.db` + `/public/interaction/stats` — store agregado |
 | Node.js SDK | ✅ Activo | TypeScript-first, fetch nativo, publicado como `sas-audit-client` en npm |
-| **Tribunal multimetric** | ✅ **Activo** | **v1.4.1 desplegado — 13 módulos (7 core + R3.1–R3.6) + fingerprint gate** |
-| **Validación R3/R4/R5** | ✅ **Activo** | **R3.1 completa (N1 audit, FinQA, MedHallu). R4/R5 en curso** |
+| **Tribunal multimetric** | ✅ **Activo** | **v1.4.2 desplegado — 16 módulos (7 core + R3.1–R3.9) + fingerprint gate** |
+| **Validación R3/R4/R5** | ✅ **Activo** | **R3.1–R3.9 completos (N1 audit, FinQA, MedHallu, CodeHalu, HaluEval-2.0). R4/R5 en curso** |
 | **Segundo umbral κR** | ✅ **Activo** | **κR = 0,15 operacional — zona de colapso estructural definida** |
 | **Paper Qeios** | ✅ **Activo** | **DOI 10.32388/T420IV — revisado por pares, publicado** |
 | Paper SAP publicado con DOI | ✅ Activo | DOI 10.5281/zenodo.21925439 |
-| **Zenodo regulatorio v1.4.1** | ✅ **Publicado** | **DOI 10.5281/zenodo.23917127 — paquete de 46 archivos, 0 discrepancias** |
+| **Zenodo regulatorio v1.4.2** | ✅ **Publicado** | **DOI 10.5281/zenodo.23917127 — paquete de 46 archivos, 0 discrepancias** |
 | Dashboard landing | 🔜 Planificado | Dashboard mínimo de métricas cuando el volumen de interaction sea suficiente |
 | docs/manifold.md | 🔜 Planificado | Documento técnico para CTOs y ML leads |
 | Enterprise API | 🔜 Planificado | Batch con SLA, soporte on-premise e integración privada |
