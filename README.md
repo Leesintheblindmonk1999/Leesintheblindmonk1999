@@ -366,9 +366,9 @@ Links:
 |---|---|
 | Tribunal version | `v1.4.2` (16 modules, R3.1–R3.9) |
 | Paper version | `v13` (Qeios) — cross-benchmark N1 audit, R3.9 |
-| Hash chain (L1) | `da3010dd153d8ad798fef115c021527b325eb868f42f4ef5d24e847d596c184e` |
+| Hash chain (L1) | `934d1c8b794c8cfaf92a370e5689fa293bed27d203a367e89656e94e59dec5bd` |
 | Hash chain (L2) | `fa18c44f570baacc876f7b45ecf85069ebcc818a150648cc4b6442a4d4a4169c` |
-| Hash chain (L6) | `d2ac1fa7247641b59ef6be74a694b9a003537ea2f95f4992dc4b559b4429b4b6` |
+| Hash chain (L6) | `bf3ceb2f8235d0f9d93927c1a35a0adb71c94d5732db185168ba6f29d1c14b52` |
 | OTS | `chain.txt.ots` + `hashes_individuales.txt.ots` (re-stamped 2026-12-28) |
 | DOI SAS (regulatory v1.4.2) | `10.5281/zenodo.23917127` |
 | DOI SAS (standard v9) | `10.5281/zenodo.19702379` |
@@ -938,9 +938,9 @@ Links:
 |---|---|
 | Versión del tribunal | `v1.4.2` (16 módulos, R3.1–R3.9) |
 | Versión del paper | `v13` (Qeios) — audit N1 multi-benchmark, R3.9 |
-| Cadena de hash (L1) | `da3010dd153d8ad798fef115c021527b325eb868f42f4ef5d24e847d596c184e` |
+| Cadena de hash (L1) | `934d1c8b794c8cfaf92a370e5689fa293bed27d203a367e89656e94e59dec5bd` |
 | Cadena de hash (L2) | `fa18c44f570baacc876f7b45ecf85069ebcc818a150648cc4b6442a4d4a4169c` |
-| Cadena de hash (L6) | `d2ac1fa7247641b59ef6be74a694b9a003537ea2f95f4992dc4b559b4429b4b6` |
+| Cadena de hash (L6) | `bf3ceb2f8235d0f9d93927c1a35a0adb71c94d5732db185168ba6f29d1c14b52` |
 | OTS | `chain.txt.ots` + `hashes_individuales.txt.ots` (re-sellado 2026-12-28) |
 | DOI SAS (regulatorio v1.4.2) | `10.5281/zenodo.23917127` |
 | DOI SAS (estándar v9) | `10.5281/zenodo.19702379` |
